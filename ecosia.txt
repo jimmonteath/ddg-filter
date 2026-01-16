@@ -1,0 +1,9 @@
+! Title: Custom filters - Ecosia search results
+
+ecosia.org##a[href*="productguide.ca"]:upward(2)
+ecosia.org##a[href*="amazon.com"]:upward(2)
+ecosia.org##a[href*="okz.ca"]:upward(2)
+ecosia.org##a[href*="walmart.com"]:upward(2)
+ecosia.org##a[href*="walmart.ca"]:upward(2)
+ecosia.org##a[href*="www.bestproductscanada.com"]:upward(2)
+ecosia.org##a[href*="productguide.ca"]:upward(2)

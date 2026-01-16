@@ -1,0 +1,16 @@
+! Title: Custom filters - DuckDuckGo search results
+
+duckduckgo.com##a[data-testid="result-title-a"][href*="productguide.ca"]:upward(.nrn-react-div)
+duckduckgo.com##.tile-wrap a[href*="productguide.ca"]:upward(.tile)
+duckduckgo.com##a[data-testid="result-title-a"][href*="amazon.com"]:upward(.nrn-react-div)
+duckduckgo.com##.tile-wrap a[href*="amazon.com"]:upward(.tile)
+duckduckgo.com##a[data-testid="result-title-a"][href*="okz.ca"]:upward(.nrn-react-div)
+duckduckgo.com##.tile-wrap a[href*="okz.ca"]:upward(.tile)
+duckduckgo.com##a[data-testid="result-title-a"][href*="walmart.com"]:upward(.nrn-react-div)
+duckduckgo.com##.tile-wrap a[href*="walmart.com"]:upward(.tile)
+duckduckgo.com##a[data-testid="result-title-a"][href*="walmart.ca"]:upward(.nrn-react-div)
+duckduckgo.com##.tile-wrap a[href*="walmart.ca"]:upward(.tile)
+duckduckgo.com##a[data-testid="result-title-a"][href*="www.bestproductscanada.com"]:upward(.nrn-react-div)
+duckduckgo.com##.tile-wrap a[href*="www.bestproductscanada.com"]:upward(.tile)
+duckduckgo.com##a[data-testid="result-title-a"][href*="productguide.ca"]:upward(.nrn-react-div)
+duckduckgo.com##.tile-wrap a[href*="productguide.ca"]:upward(.tile)

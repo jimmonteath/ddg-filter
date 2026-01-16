@@ -1,0 +1,9 @@
+! Title: Custom filters - Google search results
+
+google.*##a[href*="productguide.ca"]:upward(2)
+google.*##a[href*="amazon.com"]:upward(2)
+google.*##a[href*="okz.ca"]:upward(2)
+google.*##a[href*="walmart.com"]:upward(2)
+google.*##a[href*="walmart.ca"]:upward(2)
+google.*##a[href*="www.bestproductscanada.com"]:upward(2)
+google.*##a[href*="productguide.ca"]:upward(2)
